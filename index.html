@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhani Mahajan | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+    <!-- 1. NAVIGATION BAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">SM</a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+            </div>
+            <a href="#contact" class="btn btn-outline nav-cta">Contact</a>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+        <!-- Mobile menu overlay -->
+        <div class="mobile-menu">
+            <button class="menu-close" aria-label="Close menu">✕</button>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#certifications" class="nav-link">Certifications</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#contact" class="btn btn-outline" style="margin-top:2rem">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 2. HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-left">
+                    <span class="section-tag animate-fadeUp" style="animation-delay: 0ms">// hello world</span>
+                    <h1 class="hero-name animate-fadeUp" style="animation-delay: 80ms">
+                        Suhani<br><span class="accent-text">Mahajan</span>
+                    </h1>
+                    <h2 class="hero-title animate-fadeUp" style="animation-delay: 160ms">B.Tech CSE (AI & ML) Student</h2>
+                    <p class="hero-tagline animate-fadeUp" style="animation-delay: 240ms">Aspiring AI/ML Engineer · Python Developer · Tech Enthusiast</p>
+                    
+                    <div class="social-row animate-fadeUp" style="animation-delay: 320ms">
+                        <a href="https://www.linkedin.com/in/suhani-mahajan-2431b8328" target="_blank" class="social-icon">in</a>
+                        <a href="https://github.com/suhani2810" target="_blank" class="social-icon">gh</a>
+                        <a href="mailto:suhanimahajan2810@gmail.com" class="social-icon">✉</a>
+                    </div>
+                    
+                    <div class="cta-row animate-fadeUp" style="animation-delay: 400ms">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+                
+                <div class="hero-right">
+                    <div class="avatar-container animate-fadeUp" style="animation-delay: 480ms">
+                        <div class="glow-bg"></div>
+                        <div class="bg-particles">
+                            <div class="bg-dot d1"></div>
+                            <div class="bg-dot d2"></div>
+                            <div class="bg-dot d3"></div>
+                        </div>
+                        <div class="orbit-outer"><div class="orbit-dot dot-cyan"></div></div>
+                        <div class="orbit-inner"><div class="orbit-dot dot-violet"></div></div>
+                        <div class="avatar-visual">
+                            <img src="avatar.png" alt="Suhani Mahajan" class="avatar-img float-img">
+                        </div>
+                        <div class="particle p1">def ai():</div>
+                        <div class="particle p2">import</div>
+                        <div class="particle p3">ML ✓</div>
+                        <div class="particle p4">Python</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ABOUT SECTION -->
+        <section id="about" class="section">
+            <div class="container about-container reveal">
+                <div class="about-left">
+                    <span class="section-tag">// about me</span>
+                    <h2 class="section-title">About <span class="accent-text">Me</span></h2>
+                    <p class="body-text">
+                        I am a 2nd-year B.Tech CS (AI & ML) student with a passion for building intelligent systems and solving complex analytical problems. My journey is fueled by an insatiable curiosity for deep learning and data architecture.
+                    </p>
+                    <p class="body-text">
+                        Currently focused on Python, neural networks, and creating robust backend architectures, I thrive in environments that challenge me to push the boundaries of technology.
+                    </p>
+                    <div class="highlight-chips">
+                        <div class="chip">⚡ Quick Learner</div>
+                        <div class="chip">🧠 Analytical Thinker</div>
+                        <div class="chip">👥 Leadership Skills</div>
+                        <div class="chip">🚀 Innovation-Driven</div>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h3 class="stat-value">2nd</h3>
+                            <p class="stat-label">Year BTech CSE</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3 class="stat-value">3+</h3>
+                            <p class="stat-label">Certifications</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3 class="stat-value">AI/ML</h3>
+                            <p class="stat-label">Specialisation</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3 class="stat-value">2+</h3>
+                            <p class="stat-label">Projects Built</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. CERTIFICATIONS SECTION -->
+        <section id="certifications" class="section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <span class="section-tag">// recognition</span>
+                    <h2 class="section-title">Certifications</h2>
+                </div>
+                <div class="auto-grid">
+                    <div class="card cert-card">
+                        <div class="card-accent-bar"></div>
+                        <div class="cert-icon">🌐</div>
+                        <h3 class="card-title">Web Development Course</h3>
+                        <p class="cert-issuer">BoltIoT</p>
+                        <p class="body-text cert-desc">Comprehensive foundation in modern web technologies, HTML, CSS, JavaScript, and responsive layouts.</p>
+                        <div class="badge-success">✓ Completed</div>
+                    </div>
+                    <div class="card cert-card">
+                        <div class="card-accent-bar"></div>
+                        <div class="cert-icon">🤖</div>
+                        <h3 class="card-title">Artificial Intelligence Course</h3>
+                        <p class="cert-issuer">IIT Kanpur × BoltIoT</p>
+                        <p class="body-text cert-desc">Deep dive into machine learning algorithms, model training, and AI basics backed by IIT Kanpur.</p>
+                        <div class="badge-success">✓ Completed</div>
+                    </div>
+                    <div class="card cert-card">
+                        <div class="card-accent-bar"></div>
+                        <div class="cert-icon">🚀</div>
+                        <h3 class="card-title">AI & ML Learning + Internship</h3>
+                        <p class="cert-issuer">Launched</p>
+                        <p class="body-text cert-desc">Practical implementation of deep learning techniques via real-world industry internship projects.</p>
+                        <div class="badge-success">✓ Completed</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. WORK EXPERIENCE SECTION -->
+        <section id="experience" class="section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <span class="section-tag">// career</span>
+                    <h2 class="section-title">Work Experience</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="card timeline-card">
+                            <div class="timeline-header">
+                                <h3 class="company-name">VVDN Technologies</h3>
+                                <span class="period-badge">May 2025 – June 2025</span>
+                            </div>
+                            <h4 class="role-title">Summer Intern — Software / Python</h4>
+                            <ul class="role-list">
+                                <li><span>▸</span> Developed scalable Python architectures for internal data processes.</li>
+                                <li><span>▸</span> Collaborated with cross-functional teams to integrate ML models.</li>
+                                <li><span>▸</span> Optimized existing codebase resulting in improved execution time.</li>
+                                <li><span>▸</span> Implemented automated testing to ensure CI/CD reliability.</li>
+                                <li><span>▸</span> Presented weekly progress reports detailing performance metrics.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PROJECTS SECTION -->
+        <section id="projects" class="section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <span class="section-tag">// showcase</span>
+                    <h2 class="section-title">Projects</h2>
+                </div>
+                <div class="auto-grid">
+                    
+                    <div class="card project-card">
+                        <div class="project-header" style="background: linear-gradient(135deg, #1e1b4b, #2e1065, #0891b2);">
+                            <div class="feature-badge">★ Featured</div>
+                            <div class="project-emoji">🎵</div>
+                            <div class="pulse-dot" style="top:20%; left:20%"></div>
+                            <div class="pulse-dot" style="top:70%; right:20%"></div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="card-title">AI Mood-Based Music Player</h3>
+                            <p class="project-desc">A facial emotion recognition system that dynamically curates and plays music tracks aligning with the user's detected mood.</p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">OpenCV</span>
+                                <span class="tech-pill">TensorFlow</span>
+                                <span class="tech-pill">DeepFace</span>
+                                <span class="tech-pill">Spotify API</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/suhani2810/AI_Music_Project" target="_blank" class="btn btn-dark">GitHub</a>
+                                <a href="https://drive.google.com/file/d/1Quv9Y7HV3oiFpFRAbThO2UhQKg5fnsGu/view?usp=sharing" target="_blank" class="btn btn-outline">Live Demo ↗</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card project-card">
+                        <div class="project-header" style="background: linear-gradient(135deg, #0f3d3e, #064e3b);">
+                            <div class="project-emoji">🌱</div>
+                            <div class="pulse-dot" style="bottom:30%; left:20%"></div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="card-title">Smart Plant Watering System</h3>
+                            <p class="project-desc">An intuitive IoT solution that monitors soil moisture, temperature, and atmospheric conditions to optimize plant growth.</p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">Blynk</span>
+                                <span class="tech-pill">IoT</span>
+                                <span class="tech-pill">Arduino</span>
+                                <span class="tech-pill">Sensors</span>
+                                <span class="tech-pill">Dashboard</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-outline">Live Demo ↗</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card project-card coming-soon-card">
+                        <div class="coming-soon-content">
+                            <div class="coming-soon-emoji">⚗️</div>
+                            <h3 class="card-title">More projects coming soon</h3>
+                            <a href="#" class="btn btn-dark" style="margin-top: 1rem;">Follow on GitHub</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. SKILLS SECTION -->
+        <section id="skills" class="section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <span class="section-tag">// toolkit</span>
+                    <h2 class="section-title">Skills</h2>
+                </div>
+                
+                <div class="skills-wrapper">
+                    <div class="skill-row reveal">
+                        <h4 class="skill-category">LANGUAGES</h4>
+                        <div class="skill-badges">
+                            <div class="skill-badge" style="animation-delay: 0ms">🐍 Python</div>
+                            <div class="skill-badge" style="animation-delay: 40ms">☕ Java</div>
+                            <div class="skill-badge" style="animation-delay: 80ms">⚙️ C</div>
+                        </div>
+                    </div>
+
+                    <div class="skill-row reveal">
+                        <h4 class="skill-category">WEB TECHNOLOGIES</h4>
+                        <div class="skill-badges">
+                            <div class="skill-badge" style="animation-delay: 0ms">🌐 HTML</div>
+                            <div class="skill-badge" style="animation-delay: 40ms">🎨 CSS</div>
+                            <div class="skill-badge" style="animation-delay: 80ms">⚡ JavaScript</div>
+                            <div class="skill-badge" style="animation-delay: 120ms">⚛️ React</div>
+                        </div>
+                    </div>
+
+                    <div class="skill-row reveal">
+                        <h4 class="skill-category">DATABASES</h4>
+                        <div class="skill-badges">
+                            <div class="skill-badge" style="animation-delay: 0ms">🗃️ SQL</div>
+                            <div class="skill-badge" style="animation-delay: 40ms">🍃 MongoDB</div>
+                            <div class="skill-badge" style="animation-delay: 80ms">⚡ Redis</div>
+                        </div>
+                    </div>
+
+                    <div class="skill-row reveal">
+                        <h4 class="skill-category">AI / ML TOOLS</h4>
+                        <div class="skill-badges">
+                            <div class="skill-badge" style="animation-delay: 0ms">🔢 NumPy</div>
+                            <div class="skill-badge" style="animation-delay: 40ms">🐼 Pandas</div>
+                            <div class="skill-badge" style="animation-delay: 80ms">🧠 TensorFlow</div>
+                            <div class="skill-badge" style="animation-delay: 120ms">👁️ OpenCV</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. CONTACT SECTION -->
+        <section id="contact" class="section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <span class="section-tag">// link up</span>
+                    <h2 class="section-title">Contact</h2>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-left">
+                        <div class="contact-info-item">
+                            <div class="icon-box">✉</div>
+                            <div class="info-content">
+                                <span class="info-label">Email</span>
+                                <a href="mailto:suhanimahajan2810@gmail.com" class="info-val">suhanimahajan2810@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="icon-box">📞</div>
+                            <div class="info-content">
+                                <span class="info-label">Phone</span>
+                                <a href="tel:+919205668330" class="info-val">+91 9205668330</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="icon-box">in</div>
+                            <div class="info-content">
+                                <span class="info-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/suhani-mahajan-2431b8328" target="_blank" class="info-val">linkedin.com/in/suhani-mahajan-2431b8328</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="icon-box">gh</div>
+                            <div class="info-content">
+                                <span class="info-label">GitHub</span>
+                                <a href="https://github.com/suhani2810" target="_blank" class="info-val">github.com/suhani2810</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="icon-box">📍</div>
+                            <div class="info-content">
+                                <span class="info-label">Location</span>
+                                <span class="info-val">Gurugram, India</span>
+                            </div>
+                        </div>
+                        
+                        <div class="social-row" style="margin-top: 2rem;">
+                            <a href="https://www.linkedin.com/in/suhani-mahajan-2431b8328" target="_blank" class="social-icon">in</a>
+                            <a href="https://github.com/suhani2810" target="_blank" class="social-icon">gh</a>
+                            <a href="mailto:suhanimahajan2810@gmail.com" class="social-icon">✉</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-right">
+                        <div class="card contact-card">
+                            <form id="contact-form">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" name="message" required placeholder="Hello Suhani, let's connect..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-full submit-btn">Send Message 🚀</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & built with <span class="accent-text">❤️</span> by <span class="accent-text">Suhani Mahajan</span> · B.Tech CSE (AI & ML) · Gurugram, India</p>
+            <p class="copyright">© 2025 Suhani Mahajan · All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
